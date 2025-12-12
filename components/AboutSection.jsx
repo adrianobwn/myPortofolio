@@ -124,7 +124,7 @@ export default function AboutSection() {
                                 <h3 className="text-sm fira-code text-slate-500 mb-3">Languages</h3>
                                 <div className="flex gap-4">
                                     <span className="px-3 py-1 bg-slate-900 border border-slate-800 rounded text-sm text-slate-300">Bahasa Indonesia (Native)</span>
-                                    <span className="px-3 py-1 bg-slate-900 border border-slate-800 rounded text-sm text-slate-300">English (Professional)</span>
+                                    <span className="px-3 py-1 bg-slate-900 border border-slate-800 rounded text-sm text-slate-300">English (Basic)</span>
                                 </div>
                             </div>
                         </div>
