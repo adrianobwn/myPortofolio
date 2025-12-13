@@ -9,9 +9,9 @@ export default function ProjectsSection() {
     const [showAll, setShowAll] = useState(false);
 
     return (
-        <section id="projects" className="min-h-screen py-24 px-6 flex flex-col items-center relative z-10">
+        <section id="projects" className="min-h-screen py-16 sm:py-24 px-4 sm:px-6 flex flex-col items-center relative z-10">
             <div className="mb-12 text-center">
-                <h1 className="text-4xl font-bold mb-4 fira-code text-cyan-400">
+                <h1 className="text-3xl sm:text-4xl font-bold mb-4 fira-code text-cyan-400">
                     Featured Projects
                 </h1>
                 <p className="text-slate-400 max-w-lg mx-auto">

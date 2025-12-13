@@ -22,7 +22,7 @@ export default function ProjectSwap() {
     };
 
     return (
-        <div className="relative h-[500px] w-full max-w-md mx-auto flex items-center justify-center">
+        <div className="relative h-[420px] sm:h-[500px] w-[85vw] sm:w-full max-w-md mx-auto flex items-center justify-center">
             {cards.map((card, index) => {
                 return (
                     <Card
@@ -69,11 +69,11 @@ const Card = ({ card, index, total, removeCard }) => {
             dragConstraints={{ left: 0, right: 0 }}
             onDragEnd={handleDragEnd}
             transition={{ type: "spring", stiffness: 260, damping: 20 }}
-            className={`absolute top-0 left-0 w-full h-[450px] ${card.color} border border-slate-700 rounded-xl p-6 shadow-xl flex flex-col justify-between cursor-grab active:cursor-grabbing hover:border-cyan-500/50 transition-colors`}
+            className={`absolute top-0 left-0 w-full h-[370px] sm:h-[450px] ${card.color} border border-slate-700 rounded-xl p-4 sm:p-6 shadow-xl flex flex-col justify-between cursor-grab active:cursor-grabbing hover:border-cyan-500/50 transition-colors`}
         >
             <div>
                 {/* Image / Mockup Placeholder */}
-                <div className="w-full h-40 bg-slate-950/50 rounded-lg mb-6 overflow-hidden border border-slate-800 relative group">
+                <div className="w-full h-28 sm:h-40 bg-slate-950/50 rounded-lg mb-4 sm:mb-6 overflow-hidden border border-slate-800 relative group">
                     {card.image ? (
                         <img
                             src={card.image}
@@ -87,7 +87,7 @@ const Card = ({ card, index, total, removeCard }) => {
                     </div>
                 </div>
 
-                <h3 className="text-2xl font-bold text-white mb-2 fira-code">
+                <h3 className="text-xl sm:text-2xl font-bold text-white mb-2 fira-code">
                     {card.title}
                 </h3>
                 <p className="text-slate-300 text-sm leading-relaxed mb-4">

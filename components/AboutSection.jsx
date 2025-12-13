@@ -7,7 +7,7 @@ import { Download } from "lucide-react";
 
 export default function AboutSection() {
     return (
-        <section id="about" className="min-h-screen py-24 px-6 text-slate-300 relative z-10">
+        <section id="about" className="min-h-screen py-16 sm:py-24 px-4 sm:px-6 text-slate-300 relative z-10">
             <div className="max-w-6xl mx-auto">
                 {/* Intro Section */}
                 <div className="flex flex-col md:flex-row gap-12 items-start mb-20">
@@ -17,7 +17,7 @@ export default function AboutSection() {
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.5 }}
-                        className="w-full md:w-1/3 sticky top-24"
+                        className="w-full md:w-1/3 md:sticky md:top-24"
                     >
                         <div className="aspect-[3/4] w-full bg-slate-900 border-2 border-slate-800 rounded-xl overflow-hidden relative shadow-2xl">
                             <Image
@@ -48,7 +48,7 @@ export default function AboutSection() {
                         transition={{ duration: 0.5, delay: 0.2 }}
                         className="w-full md:w-2/3"
                     >
-                        <h1 className="text-4xl font-bold mb-6 fira-code text-white">
+                        <h1 className="text-3xl md:text-4xl font-bold mb-6 fira-code text-white">
                             <span className="text-cyan-400">&gt;</span> WhoAmI.exe
                         </h1>
 
@@ -68,7 +68,7 @@ export default function AboutSection() {
 
                         {/* Education Section */}
                         <div className="mb-12">
-                            <h2 className="text-2xl font-bold mb-6 fira-code text-white flex items-center gap-2">
+                            <h2 className="text-xl md:text-2xl font-bold mb-6 fira-code text-white flex items-center gap-2">
                                 <span className="text-cyan-400">./</span>Education
                             </h2>
                             <div className="space-y-8 border-l-2 border-slate-800 ml-3 pl-8 relative">
@@ -122,7 +122,7 @@ export default function AboutSection() {
                             </div>
                             <div className="mt-6">
                                 <h3 className="text-sm fira-code text-slate-500 mb-3">Languages</h3>
-                                <div className="flex gap-4">
+                                <div className="flex flex-wrap gap-2 md:gap-4">
                                     <span className="px-3 py-1 bg-slate-900 border border-slate-800 rounded text-sm text-slate-300">Bahasa Indonesia (Native)</span>
                                     <span className="px-3 py-1 bg-slate-900 border border-slate-800 rounded text-sm text-slate-300">English (Basic)</span>
                                 </div>
