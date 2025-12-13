@@ -94,20 +94,52 @@ export default function AboutSection() {
 
                         {/* Experience Section */}
                         <div className="mb-12">
-                            <h2 className="text-2xl font-bold mb-6 fira-code text-white flex items-center gap-2">
+                            <h2 className="text-xl md:text-2xl font-bold mb-6 fira-code text-white flex items-center gap-2">
                                 <span className="text-cyan-400">./</span>Experience
                             </h2>
-                            <div className="bg-slate-900/50 border border-slate-800 rounded-xl p-6 hover:border-cyan-500/30 transition-colors">
-                                <div className="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
-                                    <h3 className="text-lg font-bold text-white">GayakuId - E-commerce Project</h3>
-                                    <span className="text-xs fira-code px-2 py-1 bg-slate-800 rounded text-cyan-400">Sep 2025 – Nov 2025</span>
+                            <div className="space-y-6">
+                                {/* Billiard Reservation */}
+                                <div className="bg-slate-900/50 border border-slate-800 rounded-xl p-4 sm:p-6 hover:border-cyan-500/30 transition-colors">
+                                    <div className="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
+                                        <h3 className="text-base sm:text-lg font-bold text-white">Billiard Reservation System</h3>
+                                        <span className="text-xs fira-code px-2 py-1 bg-slate-800 rounded text-cyan-400 w-fit">Nov 2024 – Dec 2024</span>
+                                    </div>
+                                    <p className="text-slate-300 text-sm mb-4 font-medium">Frontend Developer & UI/UX Designer</p>
+                                    <ul className="list-disc list-outside ml-4 space-y-2 text-slate-400 text-sm marker:text-cyan-500">
+                                        <li>Built a modern web-based billiard table reservation system using <strong>React.js</strong>, <strong>Node.js/Express</strong>, and <strong>MariaDB</strong>.</li>
+                                        <li>Developed separate portals for customers and admins with real-time table availability tracking.</li>
+                                        <li>Implemented interactive admin dashboard with table management, promotion handling, and revenue analytics.</li>
+                                        <li>Designed responsive UI with <strong>Tailwind CSS</strong> for seamless user experience across devices.</li>
+                                    </ul>
                                 </div>
-                                <p className="text-slate-300 text-sm mb-4 font-medium">Frontend Developer & UI/UX Designer</p>
-                                <ul className="list-disc list-outside ml-4 space-y-2 text-slate-400 text-sm marker:text-cyan-500">
-                                    <li>Built a responsive front-end interface using <strong>Laravel</strong> and <strong>Tailwind CSS</strong>.</li>
-                                    <li>Implemented features: checkout, profile, auth, cart, rating & review, admin panel.</li>
-                                    <li>Translated <strong>Figma</strong> design mockups into pixel-perfect web pages.</li>
-                                </ul>
+
+                                {/* Klinik Sehat */}
+                                <div className="bg-slate-900/50 border border-slate-800 rounded-xl p-4 sm:p-6 hover:border-cyan-500/30 transition-colors">
+                                    <div className="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
+                                        <h3 className="text-base sm:text-lg font-bold text-white">Klinik Sehat - Healthcare Queue System</h3>
+                                        <span className="text-xs fira-code px-2 py-1 bg-slate-800 rounded text-cyan-400 w-fit">Nov 2024 – Dec 2024</span>
+                                    </div>
+                                    <p className="text-slate-300 text-sm mb-4 font-medium">Frontend Developer</p>
+                                    <ul className="list-disc list-outside ml-4 space-y-2 text-slate-400 text-sm marker:text-cyan-500">
+                                        <li>Developed a clinic queue management system using <strong>Laravel</strong> with fully functional admin panel.</li>
+                                        <li>Implemented online registration, queue tracking, and real-time notification system.</li>
+                                        <li>Deployed the application to <strong>Railway</strong> cloud platform for production use.</li>
+                                    </ul>
+                                </div>
+
+                                {/* E-HimaVote */}
+                                <div className="bg-slate-900/50 border border-slate-800 rounded-xl p-4 sm:p-6 hover:border-cyan-500/30 transition-colors">
+                                    <div className="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
+                                        <h3 className="text-base sm:text-lg font-bold text-white">E-HimaVote - Mobile Voting Application</h3>
+                                        <span className="text-xs fira-code px-2 py-1 bg-slate-800 rounded text-cyan-400 w-fit">Nov 2024 – Dec 2024</span>
+                                    </div>
+                                    <p className="text-slate-300 text-sm mb-4 font-medium">Mobile Developer</p>
+                                    <ul className="list-disc list-outside ml-4 space-y-2 text-slate-400 text-sm marker:text-cyan-500">
+                                        <li>Built a mobile voting app for student organization elections using <strong>React Native</strong> and <strong>Expo</strong>.</li>
+                                        <li>Integrated <strong>Firebase</strong> for user authentication and real-time vote counting.</li>
+                                        <li>Designed intuitive UI for seamless voting experience with real-time result updates.</li>
+                                    </ul>
+                                </div>
                             </div>
                         </div>
 
