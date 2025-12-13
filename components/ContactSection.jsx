@@ -11,7 +11,7 @@ export default function ContactSection() {
             </p>
 
             <a
-                href="mailto:adrianobawan5@gmail.com"
+                href="mailto:adrianobawan01@gmail.com"
                 className="px-8 py-3 bg-cyan-600 hover:bg-cyan-500 text-white font-bold rounded-lg fira-code transition-all"
             >
                 Send Email

@@ -1,5 +1,5 @@
 nama : Adriano Bawan
-email : adrianobawan5@gmail.com
+email : adrianobawan01@gmail.com
 linkedin : https://www.linkedin.com/in/adrianobawan/
 github : https://github.com/adrianobwn
 instagram : https://www.instagram.com/adrianobawan/
